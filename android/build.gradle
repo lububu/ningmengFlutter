@@ -1,0 +1,76 @@
+allprojects {
+    repositories {
+        flatDir { dirs 'libs'}
+        maven { url 'https://developer.huawei.com/repo/' }
+        maven { url 'https://repo1.maven.org/maven2/' }
+        maven {
+            url 'https://maven.aliyun.com/repository/central'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/jcenter'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/google'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/public'
+        }//mavenCentral的国内镜像
+        google()
+        mavenCentral()
+
+        maven {
+            url 'https://jitpack.io'
+        }
+        maven {
+            url 'https://jcenter.bintray.com/'
+        }
+        maven { url 'https://maven.rongcloud.cn/repository/maven-releases/' }  // 融云官方仓库[4,5](@ref)
+    }
+}
+buildscript {
+    ext.kotlin_version = "1.8.0"
+    repositories {
+        maven { url 'https://developer.huawei.com/repo/' }
+        maven { url 'https://repo1.maven.org/maven2/' }
+        maven {
+            url 'https://maven.aliyun.com/repository/central'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/jcenter'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/google'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/public'
+        }//mavenCentral的国内镜像
+        google()        // 必须包含Google仓库
+        mavenCentral()  // 必须包含Maven中央仓库
+
+        maven {
+            url 'https://jitpack.io'
+        }
+        maven {
+            url 'https://jcenter.bintray.com/'
+        }
+        maven { url 'https://maven.rongcloud.cn/repository/maven-releases/' }  // 融云官方仓库[4,5](@ref)
+
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.0'  // 核心修复点
+        classpath 'com.huawei.agconnect:agcp:1.9.1.300'   // 华为AGConnect插件
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

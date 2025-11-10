@@ -1,0 +1,380 @@
+name: mika
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.4.0+140
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # 相册选取照片
+  image_picker: ^1.1.2
+  wechat_assets_picker: 9.4.2
+  image_cropper: 9.0.0
+  wechat_camera_picker: ^4.3.7
+  camera: ^0.10.0
+  crop: ^0.5.5
+
+  # 网络请求
+  encrypt: ^5.0.0
+  crypto: ^3.0.1
+  retrofit: ^4.1.0
+  plugin_platform_interface: ^2.0.2
+  #  yl_net:
+  #    git: https://gl.yuan9.cn/flutter_plugins/flutter_net.git
+  dio: ^5.8.0
+  # getX
+  get: ^4.7.2
+  # 屏幕适配
+  flutter_screenutil: ^5.9.3
+  # 融云
+  rongcloud_im_wrapper_plugin: 5.12.1+1
+  # 抖动
+  shake_animation_widget: ^3.0.4
+  # 全局toast
+  oktoast: ^3.4.0
+  # webview
+  webview_flutter: ^4.10.0
+  # 国际化
+  intl: ^0.19.0
+  # 缓存
+  shared_preferences: ^2.5.2
+  # event bus
+  event_bus: ^2.0.0
+  # 双指缩放
+  extended_image: ^9.1.0
+  # 权限请求
+  permission_handler: ^11.3.1
+  # 日志
+  logger: ^2.4.0
+  appinfo:
+    path: ./appinfo/
+  plugin_ttad:
+    path: ./plugin_ttad/
+  # 设备型号
+  device_info_plus: ^11.0.0
+  # 阿里云上传
+  flutter_oss_aliyun: ^6.4.2
+  # 自动生成序列化代码
+  build_runner: ^2.4.9
+  # 序列化
+  json_serializable: ^6.9.0
+  # 注解
+  json_annotation: ^4.9.0
+  # 压缩图片
+  flutter_image_compress: ^2.4.0
+  # 访问设备文件
+  path_provider: ^2.1.5
+  # 语音记录
+  flutter_sound: ^9.28.0
+  # 路径操作库
+  path: ^1.9.0
+  # 刷新
+  easy_refresh: ^3.4.0
+  # 下拉刷新
+  pull_to_refresh_flutter3: ^2.0.2
+  # 时间操作
+  jiffy: ^6.3.2
+  # QQ、微信SDK
+  tencent_kit: 6.1.0
+  wechat_kit: ^6.0.2
+  wechat_kit_extension: ^1.0.1
+  # 多图查看
+  photo_view: ^0.15.0
+  # 截图工具
+  screenshot: ^3.0.0
+  # 跳转url
+  url_launcher: ^6.2.4
+  # 数数 Flutter 插件
+  thinking_analytics: ^3.1.0
+  flutter_dash: ^1.0.0
+  # 苹果登录
+  sign_in_with_apple: ^5.0.0
+  # 缓存
+  flutter_cache_manager: ^3.3.2
+  # 保存图片到相册
+  flutter_image_gallery_saver: ^0.0.2
+  # lottie动画
+  lottie: ^3.3.1
+  # 图片缓存
+  cached_network_image: ^3.3.0
+  # 解压缩
+  flutter_archive: ^6.0.3
+  # 音频播放
+  audioplayers: ^6.3.0
+  # 震动
+  vibration: ^3.1.3
+  # 虚线库
+  dotted_border: ^2.0.0
+  # 字符处理
+  characters: ^1.3.0
+  # SVG播放
+  drawing_animation: ^1.0.1
+  # listview定位
+  scrollview_observer: ^1.26.0
+  # 吸顶
+  extended_nested_scroll_view: ^6.2.1
+  # 视频播放
+  # video_player: ^2.10.0
+  flutter_vlc_player: ^7.4.2
+  #支付宝支付插件
+  tobias: ^5.2.0
+  # 转盘
+  flutter_fortune_wheel: ^1.3.1
+  # 支付宝支付插件
+  in_app_purchase: ^3.2.3
+  # 图片裁剪
+  # image_cropper: ^9.1.0
+  #  百度地图
+  flutter_bmflocation: ^3.8.0
+  #  基础地图：
+  flutter_baidu_mapapi_map: ^3.9.2
+  #  基础组件
+  flutter_baidu_mapapi_base: ^3.9.2
+  #  检索:
+  flutter_baidu_mapapi_search: ^3.9.2
+  #  计算工具
+  flutter_baidu_mapapi_utils: ^3.9.2
+
+dependency_overrides:
+  audioplayers: 6.3.0
+  webview_flutter_android: 4.7.0
+  image_cropper_platform_interface: 7.0.0
+
+tencent_kit:
+  app_id: 102697370
+  universal_link: https://mika.meizhuangji.cn/qq_conn/102697370/
+
+wechat_kit:
+  ios: no_pay # 默认 pay
+  app_id: wxa4d7db04d5267aac
+  universal_link: https://mika.meizhuangji.cn/mika/
+
+tobias:
+  url_scheme: https://mika.meizhuangji.cn/mika/
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.9
+  flutter_lints: ^3.0.0
+  json_serializable: ^6.7.1
+  retrofit_generator: ^9.2.0
+  pigeon: ^25.5.0
+
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/images/2.0x/
+    - assets/images/3.0x/
+    - assets/lottie/ribbon/
+    - assets/lottie/ribbon/images/
+    - assets/lottie/fish/
+    - assets/lottie/fish/images/
+    - assets/lottie/sign_fail/
+    - assets/lottie/sign_fail/images/
+    - assets/lottie/sign_success/
+    - assets/lottie/sign_success/images/
+    - assets/lottie/splash/
+    - assets/lottie/splash/images/
+    - assets/lottie/shower/clean/
+    - assets/lottie/shower/clean/images/
+    - assets/lottie/shower/cleanShaonian/
+    - assets/lottie/shower/cleanShaonian/images/
+    - assets/lottie/shower/dirty/
+    - assets/lottie/shower/dirty/images/
+    - assets/lottie/shower/dirtyShaonian/
+    - assets/lottie/shower/dirtyShaonian/images/
+    - assets/lottie/shower/bubbles/
+    - assets/lottie/shower/bubbles/images/
+    - assets/lottie/time/
+    - assets/lottie/time/images/
+    - assets/lottie/hart_bg/
+    - assets/lottie/hart_bg/images/
+    - assets/lottie/egg/
+    - assets/lottie/egg/images/
+    - assets/lottie/mainEgg/
+    - assets/lottie/mainEgg/images/
+    - assets/lottie/baby/
+    - assets/lottie/changMikaLottie/
+    - assets/lottie/changMikaLottie/images/
+    - assets/lottie/heart/
+    - assets/lottie/heart/images/
+    - assets/lottie/unlockRoom/
+    - assets/lottie/unlockRoom/images/
+    - assets/lottie/progress/
+    - assets/lottie/progress/images/
+    - assets/lottie/canLevelUp/
+    - assets/lottie/canLevelUp/images/
+    - assets/lottie/baby/babyEnd/
+    - assets/lottie/baby/babyEnd/images/
+    - assets/lottie/baby/default_1/
+    - assets/lottie/baby/default_1/images/
+    - assets/lottie/baby/default_3/
+    - assets/lottie/baby/default_3/images/
+    - assets/lottie/baby/default_4/
+    - assets/lottie/baby/default_4/images/
+    - assets/lottie/baby/baby_daily_main1/
+    - assets/lottie/baby/baby_daily_main1/images/
+    - assets/lottie/baby/baby_daily_main2/
+    - assets/lottie/baby/baby_daily_main2/images/
+    - assets/lottie/baby/baby_daily_main3/
+    - assets/lottie/baby/baby_daily_main3/images/
+    - assets/lottie/baby/baby_daily_main4/
+    - assets/lottie/baby/baby_daily_main4/images/
+    - assets/lottie/baby/baby_daily_main5/
+    - assets/lottie/baby/baby_daily_main5/images/
+    - assets/lottie/growFootprint/
+    - assets/lottie/growFootprint/images/
+    - assets/lottie/like/
+    - assets/lottie/like/images/
+    - assets/lottie/recording/
+    - assets/lottie/act_confirm/
+    - assets/lottie/act_confirm/images/
+    - assets/lottie/audio_play/
+    - assets/lottie/audio_play/images/
+    - assets/lottie/live/live_0/
+    - assets/lottie/live/live_0/images/
+    - assets/lottie/live/live_1/
+    - assets/lottie/live/live_1/images/
+    - assets/lottie/live/live_2/
+    - assets/lottie/live/live_2/images/
+    - assets/lottie/live/live_3/
+    - assets/lottie/live/live_3/images/
+    - assets/lottie/live/live_0_1/
+    - assets/lottie/live/live_0_1/images/
+    - assets/lottie/live/live_1_1/
+    - assets/lottie/live/live_1_1/images/
+    - assets/lottie/live/live_2_1/
+    - assets/lottie/live/live_2_1/images/
+    - assets/lottie/live/live_3_1/
+    - assets/lottie/live/live_3_1/images/
+    - assets/lottie/live/live_0_2/
+    - assets/lottie/live/live_0_2/images/
+    - assets/lottie/live/live_1_2/
+    - assets/lottie/live/live_1_2/images/
+    - assets/lottie/live/live_2_2/
+    - assets/lottie/live/live_2_2/images/
+    - assets/lottie/live/live_3_2/
+    - assets/lottie/live/live_3_2/images/
+    - assets/lottie/painting/
+    - assets/lottie/painting/images/
+    - assets/lottie/grading_papers/
+    - assets/lottie/grading_papers/images/
+    - assets/lottie/refresher/header/
+    - assets/lottie/refresher/header/images/
+    - assets/audio/reward/
+    - assets/audio/interaction/
+    - assets/audio/furniture/
+    - assets/audio/showReward/
+    - assets/audio/bg/
+    - assets/audio/performance/
+    - assets/audio/poison/
+    - assets/audio/lottery/
+    - assets/audio/get_success/
+    - assets/audio/workshop/r/
+    - assets/audio/workshop/sr/
+    - assets/audio/workshop/ssr/
+    - assets/lottie/poison_day_dark/
+    - assets/lottie/poison_day_dark/images/
+    - assets/lottie/poison_day_light/
+    - assets/lottie/poison_day_light/images/
+    - assets/lottie/poison_vs/
+    - assets/lottie/poison_vs/images/
+    - assets/lottie/chat_burn/
+    - assets/lottie/chat_burn/images/
+    - assets/audio/already_week_bg/
+    - assets/audio/already_week_send_success/
+    - assets/audio/already_month_bg/
+    - assets/audio/already_month_jigsaw/
+    - assets/audio/interaction_game_error/
+    - assets/audio/interaction_game_correct/
+    - assets/lottie/already_week/wish/
+    - assets/lottie/already_week/wish/images/
+    - assets/lottie/already_week/finger/
+    - assets/lottie/already_week/finger/images/
+    - assets/lottie/already_week/combustion/
+    - assets/lottie/already_week/combustion/images/
+    - assets/lottie/already_week/blow/
+    - assets/lottie/already_week/blow/images/
+    - assets/lottie/already_week/extinguish/
+    - assets/lottie/already_week/extinguish/images/
+    - assets/lottie/already_week/sprinkle_flowers/
+    - assets/lottie/already_week/sprinkle_flowers/images/
+    - assets/lottie/already_week/page_turning/
+    - assets/lottie/already_week/page_turning/images/
+    - assets/lottie/already_week/close_book/
+    - assets/lottie/already_week/close_book/images/
+    - assets/lottie/already_month/look_for/
+    - assets/lottie/already_month/look_for/images/
+    - assets/lottie/already_month/musical_note/
+    - assets/lottie/already_month/musical_note/images/
+    - assets/lottie/poison_turn/
+    - assets/lottie/poison_turn/images/
+    - assets/lottie/poison_eye_open/
+    - assets/lottie/poison_eye_open/images/
+    - assets/lottie/poison_eye_run/
+    - assets/lottie/poison_eye_run/images/
+    - assets/lottie/poison_eye_close/
+    - assets/lottie/poison_eye_close/images/
+    - assets/lottie/poison/
+    - assets/lottie/poison/images/
+    - assets/lottie/sanAndGuessPlay/
+    - assets/lottie/sanAndGuessPlay/images/
+    - assets/lottie/sanAndGuessPlayCircle/
+    - assets/lottie/sanAndGuessPlayCircle/images/
+    - assets/lottie/sanAndGuessPlayRect/
+    - assets/lottie/sanAndGuessPlayRect/images/
+    - assets/lottie/mi_chat_mail_open/
+    - assets/lottie/mi_chat_mail_open/images/
+    - assets/lottie/vcm/take_card/
+    - assets/lottie/vcm/take_card/images/
+    - assets/lottie/thoughts_lock/
+    - assets/lottie/thoughts_lock/images/
+    - assets/lottie/raffle/first/
+    - assets/lottie/raffle/first/images/
+    - assets/lottie/raffle/r/
+    - assets/lottie/raffle/r/images/
+    - assets/lottie/raffle/sr/
+    - assets/lottie/raffle/sr/images/
+    - assets/lottie/raffle/ssr/
+    - assets/lottie/raffle/ssr/images/
+
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: jcytFont
+      fonts:
+        - asset: assets/fonts/jcyt500.ttf
+    - family: jnbbhFont
+      fonts:
+        - asset: assets/fonts/jnbb_bold.ttf
+    - family: pingfangFont
+      fonts:
+        - asset: assets/fonts/PingFangMedium_0.ttf
+
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

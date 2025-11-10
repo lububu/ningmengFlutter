@@ -1,0 +1,391 @@
+PODS:
+  - AdReport (1.5.4):
+    - AdReport/Core (= 1.5.4)
+  - AdReport/Core (1.5.4)
+  - Ads-CN-Beta/BUAdLive (7.1.0.1)
+  - Ads-CN-Beta/BUAdLive-Framework (7.1.0.1):
+    - Ads-CN-Beta/BUAdLive
+    - BUTTSDKFramework/LivePull-Lite (= 1.46.2.7-premium)
+  - Ads-CN-Beta/BUAdSDK (7.1.0.1)
+  - Ads-CN-Beta/CSJMediation (7.1.0.1):
+    - Ads-CN-Beta/BUAdLive-Framework
+    - Ads-CN-Beta/CSJMediation-Only
+  - Ads-CN-Beta/CSJMediation-Only (7.1.0.1):
+    - Ads-CN-Beta/BUAdSDK
+  - appinfo (0.0.1):
+    - Flutter
+  - audioplayers_darwin (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - BaiduMobAdSDK (5.394)
+  - BUTTSDKFramework/Core (1.46.2.7-premium)
+  - BUTTSDKFramework/LiveBase (1.46.2.7-premium):
+    - BUTTSDKFramework/Core
+    - BUTTSDKFramework/Reachability
+  - BUTTSDKFramework/LivePlayer/Base (1.46.2.7-premium):
+    - BUTTSDKFramework/Core
+    - BUTTSDKFramework/LiveBase
+    - BUTTSDKFramework/Reachability
+  - BUTTSDKFramework/LivePlayer/Lite (1.46.2.7-premium):
+    - BUTTSDKFramework/LivePlayer/Base
+    - BUTTSDKFramework/PlayerCore/LiveLite
+  - BUTTSDKFramework/LivePull-Lite (1.46.2.7-premium):
+    - BUTTSDKFramework/LivePlayer/Lite
+    - BUTTSDKFramework/Strategy/Lite
+  - BUTTSDKFramework/PlayerCore/Base (1.46.2.7-premium):
+    - BUTTSDKFramework/Core
+    - BUTTSDKFramework/Tools
+  - BUTTSDKFramework/PlayerCore/LiveLite (1.46.2.7-premium):
+    - BUTTSDKFramework/PlayerCore/Base
+    - BUTTSDKFramework/TTFFmpeg/LiveLite
+  - BUTTSDKFramework/Reachability (1.46.2.7-premium)
+  - BUTTSDKFramework/SSL (1.46.2.7-premium)
+  - BUTTSDKFramework/Strategy/Core (1.46.2.7-premium):
+    - BUTTSDKFramework/LiveBase
+    - BUTTSDKFramework/Reachability
+  - BUTTSDKFramework/Strategy/Lite (1.46.2.7-premium):
+    - BUTTSDKFramework/LivePlayer/Lite
+    - BUTTSDKFramework/Strategy/Core
+  - BUTTSDKFramework/Tools (1.46.2.7-premium):
+    - BUTTSDKFramework/SSL
+  - BUTTSDKFramework/TTFFmpeg/Base (1.46.2.7-premium):
+    - BUTTSDKFramework/Tools
+  - BUTTSDKFramework/TTFFmpeg/LiveLite (1.46.2.7-premium):
+    - BUTTSDKFramework/TTFFmpeg/Base
+  - camera_avfoundation (0.0.1):
+    - Flutter
+  - Common (1.2.7):
+    - Common/Core (= 1.2.7)
+  - Common/Core (1.2.7)
+  - device_info_plus (0.0.1):
+    - Flutter
+  - Flutter (1.0.0)
+  - flutter_archive (0.0.1):
+    - Flutter
+    - ZIPFoundation (= 0.9.19)
+  - flutter_image_compress_common (1.0.0):
+    - Flutter
+    - Mantle
+    - SDWebImage
+    - SDWebImageWebPCoder
+  - flutter_image_gallery_saver (0.0.1):
+    - Flutter
+  - flutter_sound (9.28.0):
+    - Flutter
+    - flutter_sound_core (= 9.28.0)
+  - flutter_sound_core (9.28.0)
+  - flutter_vlc_player (3.0.3):
+    - Flutter
+    - MobileVLCKit (~> 3.6.0b12)
+  - GDTMobSDK (4.15.41)
+  - GMBaiduAdapter-Beta (5.394.0):
+    - Ads-CN-Beta/CSJMediation-Only (>= 7.1.0.0)
+  - GMGdtAdapter-Beta (4.15.41.1):
+    - Ads-CN-Beta/CSJMediation-Only (>= 7.1.0.1)
+  - GMKsAdapter-Beta (4.6.30.1.1):
+    - Ads-CN-Beta/CSJMediation-Only (>= 7.1.0.1)
+  - image_cropper (0.0.4):
+    - Flutter
+    - TOCropViewController (~> 2.7.4)
+  - image_picker_ios (0.0.1):
+    - Flutter
+  - in_app_purchase_storekit (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - KSAdSDK (4.6.30.1)
+  - libwebp (1.5.0):
+    - libwebp/demux (= 1.5.0)
+    - libwebp/mux (= 1.5.0)
+    - libwebp/sharpyuv (= 1.5.0)
+    - libwebp/webp (= 1.5.0)
+  - libwebp/demux (1.5.0):
+    - libwebp/webp
+  - libwebp/mux (1.5.0):
+    - libwebp/demux
+  - libwebp/sharpyuv (1.5.0)
+  - libwebp/webp (1.5.0):
+    - libwebp/sharpyuv
+  - Mantle (2.2.0):
+    - Mantle/extobjc (= 2.2.0)
+  - Mantle/extobjc (2.2.0)
+  - MobileVLCKit (3.6.1b1)
+  - path_provider_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - permission_handler_apple (9.3.0):
+    - Flutter
+  - photo_manager (3.7.1):
+    - Flutter
+    - FlutterMacOS
+  - plugin_ttad (0.0.1):
+    - Flutter
+  - rongcloud_im_wrapper_plugin (0.0.1):
+    - Flutter
+    - RongCloudIM/ChatRoom (= 5.12.1)
+    - RongCloudIM/IMLibCore (= 5.12.1)
+  - RongCloudIM/ChatRoom (5.12.1):
+    - RongCloudIM/IMLibCore
+  - RongCloudIM/IMLibCore (5.12.1)
+  - SDWebImage (5.21.2):
+    - SDWebImage/Core (= 5.21.2)
+  - SDWebImage/Core (5.21.2)
+  - SDWebImageWebPCoder (0.14.6):
+    - libwebp (~> 1.0)
+    - SDWebImage/Core (~> 5.17)
+  - sensors_plus (0.0.1):
+    - Flutter
+  - shared_preferences_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - sign_in_with_apple (0.0.1):
+    - Flutter
+  - sqflite_darwin (0.0.4):
+    - Flutter
+    - FlutterMacOS
+  - TAThirdParty (0.3.5)
+  - tencent_kit (6.1.0):
+    - Flutter
+    - tencent_kit/vendor (= 6.1.0)
+  - tencent_kit/vendor (6.1.0):
+    - Flutter
+  - thinking_analytics (3.2.0):
+    - Flutter
+    - TAThirdParty (= 0.3.5)
+    - ThinkingSDK (= 3.1.4)
+  - ThinkingDataCore (1.2.2):
+    - ThinkingDataCore/Main (= 1.2.2)
+  - ThinkingDataCore/iOS (1.2.2)
+  - ThinkingDataCore/Main (1.2.2):
+    - ThinkingDataCore/iOS
+    - ThinkingDataCore/OSX
+    - ThinkingDataCore/tvOS
+    - ThinkingDataCore/versionOS
+    - ThinkingDataCore/watchOS
+  - ThinkingSDK (3.1.4):
+    - ThinkingSDK/Main (= 3.1.4)
+  - ThinkingSDK/iOS (3.1.4):
+    - ThinkingDataCore (= 1.2.2)
+  - ThinkingSDK/Main (3.1.4):
+    - ThinkingSDK/iOS
+    - ThinkingSDK/OSX
+  - tobias (0.0.1):
+    - Flutter
+    - tobias/normal (= 0.0.1)
+  - tobias/normal (0.0.1):
+    - Flutter
+  - TOCropViewController (2.7.4)
+  - UMCommon (7.5.3):
+    - UMDevice
+  - UMDevice (3.4.0)
+  - url_launcher_ios (0.0.1):
+    - Flutter
+  - vibration (3.0.0):
+    - Flutter
+  - video_player_avfoundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - webview_flutter_wkwebview (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - wechat_kit (6.0.2):
+    - Flutter
+    - wechat_kit/no_pay (= 6.0.2)
+    - wechat_kit/vendor (= 6.0.2)
+  - wechat_kit/no_pay (6.0.2):
+    - Flutter
+  - wechat_kit/vendor (6.0.2):
+    - Flutter
+  - ZIPFoundation (0.9.19)
+
+DEPENDENCIES:
+  - AdReport
+  - Ads-CN-Beta/CSJMediation (= 7.1.0.1)
+  - appinfo (from `.symlinks/plugins/appinfo/ios`)
+  - audioplayers_darwin (from `.symlinks/plugins/audioplayers_darwin/darwin`)
+  - BaiduMobAdSDK (= 5.394)
+  - camera_avfoundation (from `.symlinks/plugins/camera_avfoundation/ios`)
+  - Common (= 1.2.7)
+  - device_info_plus (from `.symlinks/plugins/device_info_plus/ios`)
+  - Flutter (from `Flutter`)
+  - flutter_archive (from `.symlinks/plugins/flutter_archive/ios`)
+  - flutter_image_compress_common (from `.symlinks/plugins/flutter_image_compress_common/ios`)
+  - flutter_image_gallery_saver (from `.symlinks/plugins/flutter_image_gallery_saver/ios`)
+  - flutter_sound (from `.symlinks/plugins/flutter_sound/ios`)
+  - flutter_vlc_player (from `.symlinks/plugins/flutter_vlc_player/ios`)
+  - GDTMobSDK (= 4.15.41)
+  - GMBaiduAdapter-Beta (= 5.394.0)
+  - GMGdtAdapter-Beta (= 4.15.41.1)
+  - GMKsAdapter-Beta (= 4.6.30.1.1)
+  - image_cropper (from `.symlinks/plugins/image_cropper/ios`)
+  - image_picker_ios (from `.symlinks/plugins/image_picker_ios/ios`)
+  - in_app_purchase_storekit (from `.symlinks/plugins/in_app_purchase_storekit/darwin`)
+  - KSAdSDK (= 4.6.30.1)
+  - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
+  - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
+  - photo_manager (from `.symlinks/plugins/photo_manager/ios`)
+  - plugin_ttad (from `.symlinks/plugins/plugin_ttad/ios`)
+  - rongcloud_im_wrapper_plugin (from `.symlinks/plugins/rongcloud_im_wrapper_plugin/ios`)
+  - sensors_plus (from `.symlinks/plugins/sensors_plus/ios`)
+  - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+  - sign_in_with_apple (from `.symlinks/plugins/sign_in_with_apple/ios`)
+  - sqflite_darwin (from `.symlinks/plugins/sqflite_darwin/darwin`)
+  - tencent_kit (from `.symlinks/plugins/tencent_kit/ios`)
+  - thinking_analytics (from `.symlinks/plugins/thinking_analytics/ios`)
+  - tobias (from `.symlinks/plugins/tobias/ios`)
+  - UMCommon
+  - UMDevice
+  - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
+  - vibration (from `.symlinks/plugins/vibration/ios`)
+  - video_player_avfoundation (from `.symlinks/plugins/video_player_avfoundation/darwin`)
+  - webview_flutter_wkwebview (from `.symlinks/plugins/webview_flutter_wkwebview/darwin`)
+  - wechat_kit (from `.symlinks/plugins/wechat_kit/ios`)
+
+SPEC REPOS:
+  https://gl.yuan9.cn/chenyu/Specs-iOS:
+    - AdReport
+    - Common
+  https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git:
+    - Ads-CN-Beta
+    - BaiduMobAdSDK
+    - BUTTSDKFramework
+    - flutter_sound_core
+    - GDTMobSDK
+    - GMBaiduAdapter-Beta
+    - GMGdtAdapter-Beta
+    - GMKsAdapter-Beta
+    - KSAdSDK
+    - libwebp
+    - Mantle
+    - MobileVLCKit
+    - RongCloudIM
+    - SDWebImage
+    - SDWebImageWebPCoder
+    - TAThirdParty
+    - ThinkingDataCore
+    - ThinkingSDK
+    - TOCropViewController
+    - UMCommon
+    - UMDevice
+    - ZIPFoundation
+
+EXTERNAL SOURCES:
+  appinfo:
+    :path: ".symlinks/plugins/appinfo/ios"
+  audioplayers_darwin:
+    :path: ".symlinks/plugins/audioplayers_darwin/darwin"
+  camera_avfoundation:
+    :path: ".symlinks/plugins/camera_avfoundation/ios"
+  device_info_plus:
+    :path: ".symlinks/plugins/device_info_plus/ios"
+  Flutter:
+    :path: Flutter
+  flutter_archive:
+    :path: ".symlinks/plugins/flutter_archive/ios"
+  flutter_image_compress_common:
+    :path: ".symlinks/plugins/flutter_image_compress_common/ios"
+  flutter_image_gallery_saver:
+    :path: ".symlinks/plugins/flutter_image_gallery_saver/ios"
+  flutter_sound:
+    :path: ".symlinks/plugins/flutter_sound/ios"
+  flutter_vlc_player:
+    :path: ".symlinks/plugins/flutter_vlc_player/ios"
+  image_cropper:
+    :path: ".symlinks/plugins/image_cropper/ios"
+  image_picker_ios:
+    :path: ".symlinks/plugins/image_picker_ios/ios"
+  in_app_purchase_storekit:
+    :path: ".symlinks/plugins/in_app_purchase_storekit/darwin"
+  path_provider_foundation:
+    :path: ".symlinks/plugins/path_provider_foundation/darwin"
+  permission_handler_apple:
+    :path: ".symlinks/plugins/permission_handler_apple/ios"
+  photo_manager:
+    :path: ".symlinks/plugins/photo_manager/ios"
+  plugin_ttad:
+    :path: ".symlinks/plugins/plugin_ttad/ios"
+  rongcloud_im_wrapper_plugin:
+    :path: ".symlinks/plugins/rongcloud_im_wrapper_plugin/ios"
+  sensors_plus:
+    :path: ".symlinks/plugins/sensors_plus/ios"
+  shared_preferences_foundation:
+    :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+  sign_in_with_apple:
+    :path: ".symlinks/plugins/sign_in_with_apple/ios"
+  sqflite_darwin:
+    :path: ".symlinks/plugins/sqflite_darwin/darwin"
+  tencent_kit:
+    :path: ".symlinks/plugins/tencent_kit/ios"
+  thinking_analytics:
+    :path: ".symlinks/plugins/thinking_analytics/ios"
+  tobias:
+    :path: ".symlinks/plugins/tobias/ios"
+  url_launcher_ios:
+    :path: ".symlinks/plugins/url_launcher_ios/ios"
+  vibration:
+    :path: ".symlinks/plugins/vibration/ios"
+  video_player_avfoundation:
+    :path: ".symlinks/plugins/video_player_avfoundation/darwin"
+  webview_flutter_wkwebview:
+    :path: ".symlinks/plugins/webview_flutter_wkwebview/darwin"
+  wechat_kit:
+    :path: ".symlinks/plugins/wechat_kit/ios"
+
+SPEC CHECKSUMS:
+  AdReport: 1207031fe6618c0c6c72dfb498be1c0595415ad2
+  Ads-CN-Beta: 67883e8e60615563838764be66dd92494619ae57
+  appinfo: 03f627e73c95d0002d2c0292d1f16649d2951f35
+  audioplayers_darwin: 4f9ca89d92d3d21cec7ec580e78ca888e5fb68bd
+  BaiduMobAdSDK: 5c5bd241d86a9adc3b46cc4f8765284be242bdc5
+  BUTTSDKFramework: b5d45b40003335843f05088c2373cef0b5638a9e
+  camera_avfoundation: be3be85408cd4126f250386828e9b1dfa40ab436
+  Common: 4cc93a446d24e13724e721df136758e0706a3cd7
+  device_info_plus: 21fcca2080fbcd348be798aa36c3e5ed849eefbe
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  flutter_archive: ad8edfd7f7d1bb12058d05424ba93e27d9930efe
+  flutter_image_compress_common: 1697a328fd72bfb335507c6bca1a65fa5ad87df1
+  flutter_image_gallery_saver: 0453c83412e9691abef94c04c8d180724f5083a8
+  flutter_sound: b9236a5875299aaa4cef1690afd2f01d52a3f890
+  flutter_sound_core: 427465f72d07ab8c3edbe8ffdde709ddacd3763c
+  flutter_vlc_player: adffbf4816d69407ca712e4cc1ff1d257b4fd0a9
+  GDTMobSDK: d549f5d0c06c2534dbce08cfb21e2266975b7f5a
+  GMBaiduAdapter-Beta: 3498eb4e1452b299f6271df1daaeacaa8562aa35
+  GMGdtAdapter-Beta: a58f2ca987017f38e99d5acb122430cfed4e6070
+  GMKsAdapter-Beta: f0ccc10a345a384fade84dfed56e238013405145
+  image_cropper: c4326ea50132b1e1564499e5d32a84f01fb03537
+  image_picker_ios: 7fe1ff8e34c1790d6fff70a32484959f563a928a
+  in_app_purchase_storekit: d1a48cb0f8b29dbf5f85f782f5dd79b21b90a5e6
+  KSAdSDK: 15d8613714c8f1728b0bd6d461a3d7e316e61982
+  libwebp: 02b23773aedb6ff1fd38cec7a77b81414c6842a8
+  Mantle: c5aa8794a29a022dfbbfc9799af95f477a69b62d
+  MobileVLCKit: 2d9c7c373393ae43086aeeff890bf0b1afc15c5c
+  path_provider_foundation: 080d55be775b7414fd5a5ef3ac137b97b097e564
+  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
+  photo_manager: 1d80ae07a89a67dfbcae95953a1e5a24af7c3e62
+  plugin_ttad: e37b902b5938046d3f41e16dadb66d68c0de3c83
+  rongcloud_im_wrapper_plugin: 0b86e71b909e58aa3cb52e7f1132506c769f900b
+  RongCloudIM: 6999997ece7d7b9a0bdd879b11bbd9b841b75385
+  SDWebImage: 9f177d83116802728e122410fb25ad88f5c7608a
+  SDWebImageWebPCoder: e38c0a70396191361d60c092933e22c20d5b1380
+  sensors_plus: 6a11ed0c2e1d0bd0b20b4029d3bad27d96e0c65b
+  shared_preferences_foundation: 9e1978ff2562383bd5676f64ec4e9aa8fa06a6f7
+  sign_in_with_apple: c5dcc141574c8c54d5ac99dd2163c0c72ad22418
+  sqflite_darwin: 20b2a3a3b70e43edae938624ce550a3cbf66a3d0
+  TAThirdParty: 65db0235cd209237781535f19f9d0eef706156e5
+  tencent_kit: ddd467d247a3a28585a5306d12066c59dc88f0a9
+  thinking_analytics: 0bbdd96d92317a5a85e9aa07ad0dd11296a1e546
+  ThinkingDataCore: 696567a978c47e918da8a62e64e7dffa49584af5
+  ThinkingSDK: 2253971c4dc2dc11951c2366064b9a87b2f5c0da
+  tobias: f9c405df3ded93ad34539200fe3e7779cfb19081
+  TOCropViewController: 80b8985ad794298fb69d3341de183f33d1853654
+  UMCommon: 3b850836e8bc162b4e7f6b527d30071ed8ea75a1
+  UMDevice: dcdf7ec167387837559d149fbc7d793d984faf82
+  url_launcher_ios: 694010445543906933d732453a59da0a173ae33d
+  vibration: 69774ad57825b11c951ee4c46155f455d7a592ce
+  video_player_avfoundation: 2cef49524dd1f16c5300b9cd6efd9611ce03639b
+  webview_flutter_wkwebview: 1821ceac936eba6f7984d89a9f3bcb4dea99ebb2
+  wechat_kit: b50b40a52ad88cb9e378a32e300a2d8bdc0e4726
+  ZIPFoundation: b8c29ea7ae353b309bc810586181fd073cb3312c
+
+PODFILE CHECKSUM: 3052d1e1753c5a6a57156df40339463bdbc7f163
+
+COCOAPODS: 1.16.2

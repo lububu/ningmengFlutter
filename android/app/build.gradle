@@ -1,0 +1,189 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+    id 'com.huawei.agconnect'
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) {
+    flutterVersionCode = '1'
+}
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) {
+    flutterVersionName = '1.0'
+}
+
+android {
+    namespace "com.hankaya.mika"
+    compileSdk 35
+    configurations.all {
+        resolutionStrategy {
+//            force 'com.android.tools.build:gradle:8.1.0' // 强制使用指定 AGP 版本
+            force 'androidx.core:core:1.15.0' // 使用包含 lStar 的版本
+            force 'androidx.core:core-ktx:1.15.0'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+
+    defaultConfig {
+        applicationId "com.hankaya.mika"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
+        minSdkVersion 24
+        targetSdkVersion 33
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+
+        multiDexEnabled true
+        ndk {
+            //目前已支持 "armeabi-v7a","arm64-v8a","x86","x86_64" 平台架构
+            abiFilters "arm64-v8a"
+        }
+        manifestPlaceholders = [
+                //启用 rongpush，如不需要 RongPush 也可以禁用
+                RONG_PUSH_ENABLE: "false",
+                // 小米相关应用参数
+                XIAOMI_APP_ID   : "${MI_PUSH_APPID}",
+                XIAOMI_APP_KEY  : "${MI_PUSH_APPKEY}",
+
+                HW_PUSH_ENABLE  : "true",
+
+                OPPO_APP_KEY    : "${OPPO_APP_KEY}",
+                OPPO_APP_SECRET : "${OPPO_APP_SECRET}",
+
+                VIVO_APP_ID     : "${VIVO_APP_ID}",
+                VIVO_APP_KEY    : "${VIVO_APP_KEY}",
+        ]
+    }
+    signingConfigs {
+        release {
+            storeFile file("mika_keystore.jks")
+            storePassword "yuankillers"
+            keyAlias "haokanya"
+            keyPassword "yuankillers"
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            zipAlignEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+        debug {
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            minifyEnabled false
+            shrinkResources false
+            zipAlignEnabled false
+            signingConfig signingConfigs.release
+        }
+
+
+    }
+    /*flavorDimensions "flavor"
+    productFlavors {
+        normal {
+            dimension "flavor"
+        }
+        beta {
+            dimension "flavor"
+        }
+        publish {
+            dimension "flavor"
+        }
+
+
+    }*/
+
+    applicationVariants.all {
+        def buildType = it.buildType.name
+        println "------$buildType-------"
+        println(it)
+        it.outputs.all {
+            if ("release".equalsIgnoreCase(buildType)) {
+                outputFileName = "v" + defaultConfig.versionName + "-${getTime()}.apk"
+            } else {
+                outputFileName = "app-" + buildType + "-v" + defaultConfig.versionName + "-versioncode-" + defaultConfig.versionCode + "-${getTime()}.apk"
+            }
+        }
+    }
+
+    packagingOptions {
+        pickFirst 'lib/arm64-v8a/libc++_shared.so'
+        pickFirst 'lib/armeabi-v7a/libc++_shared.so'
+        pickFirst 'lib/x86/libc++_shared.so'
+        pickFirst 'lib/x86_64/libc++_shared.so'
+    }
+
+    dependencies {
+        implementation fileTree(dir: "libs", include: ["*.jar", "*.aar"])
+
+        implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+        implementation "org.jetbrains.kotlin:kotlin-reflect:$kotlin_version"
+        implementation "androidx.appcompat:appcompat:1.6.1"         // [!code focus]
+        implementation "androidx.core:core-ktx:1.15.0"
+        implementation "androidx.recyclerview:recyclerview:1.3.2"   // [!code focus]  //umeng
+        //umeng分析
+        implementation 'com.umeng.umsdk:common:9.8.0'
+        implementation 'com.umeng.umsdk:utdid:1.5.2.3'
+        implementation 'com.umeng.umsdk:asms:1.8.6'
+        implementation 'com.umeng.umsdk:apm:1.9.10'
+        //友盟分享
+//        implementation 'com.umeng.umsdk:share-core:7.3.5'F
+//        implementation 'com.umeng.umsdk:share-board:7.3.5'
+//        implementation 'com.umeng.umsdk:share-wx:7.3.5'
+//        implementation 'com.tencent.mm.opensdk:wechat-sdk-android:6.8.24'
+//        implementation 'com.umeng.umsdk:share-qq:7.3.5'//QQ完整版v
+        api 'com.tencent.vasdolly:helper:3.0.6'
+        def pushVersion = "5.8.0"
+        implementation "cn.rongcloud.sdk.push:rong:${pushVersion}"
+        implementation "cn.rongcloud.sdk.push:xiaomi:${pushVersion}"
+        implementation "cn.rongcloud.sdk.push:huawei:${pushVersion}"
+        implementation "cn.rongcloud.sdk.push:oppo:${pushVersion}"
+        implementation "cn.rongcloud.sdk.push:vivo:${pushVersion}"
+        implementation "com.huawei.hms:push:6.13.0.300"
+
+        compileOnly 'cn.rongcloud.sdk:im_libcore:5.12.1'
+        compileOnly files('lib_map/BaiduLBS_Android.jar')
+    }
+}
+/**
+ * 获取日期串
+ * @return
+ */
+def getTime() {
+    TimeZone.setDefault(TimeZone.getTimeZone("GMT+8"))
+    Calendar cal = Calendar.getInstance()
+    def date = cal.getTime()
+    def formattedDate = date.format('ddHHmm')
+    return formattedDate
+}
+
+flutter {
+    source '../..'
+}
+
+dependencies {}
+
